@@ -7,10 +7,10 @@
   "source_count": 127,
   "dependency_count": 28,
   "counts": {
-    "ads": 149182,
+    "ads": 149108,
     "ai": 116,
     "binance": 14,
-    "cn": 7920,
+    "cn": 7923,
     "global": 739,
     "google": 724,
     "okx": 20,
@@ -109,7 +109,7 @@
     {
       "id": "cn",
       "policy": "DIRECT",
-      "rule_count": 7920,
+      "rule_count": 7923,
       "protected_rule_count": 1028
     }
   ],
@@ -1427,5 +1427,5 @@
       "enabled": true
     }
   ],
-  "semantic_sha256": "f878e75f4310b9aada614699bd3aafb4d12dbc47160f15ffe4250c403f7fc5bb"
+  "semantic_sha256": "ca8c59a99b6e977be60937536e3897a9031ccd898e802653169c850484c9281a"
 }

@@ -131,6 +131,7 @@ DOMAIN,cdn.deepseek.com
 DOMAIN,cdnrefresh.ctdidcii.cn
 DOMAIN,cdnstatic.tencentcs.com
 DOMAIN,certs.apple.com
+DOMAIN,challenges.cloudflare-cn.com
 DOMAIN,chat.bilibili.com
 DOMAIN,chat.deepseek.com
 DOMAIN,chat1.jd.com
@@ -3035,6 +3036,7 @@ DOMAIN-SUFFIX,gongyi.xin
 DOMAIN-SUFFIX,goodluckcalendar.com
 DOMAIN-SUFFIX,goofish.com
 DOMAIN-SUFFIX,goofy-edge.cn
+DOMAIN-SUFFIX,goproxy.cn
 DOMAIN-SUFFIX,gorouter.info
 DOMAIN-SUFFIX,goselling.com
 DOMAIN-SUFFIX,goto-game.cn
@@ -5314,6 +5316,7 @@ DOMAIN-SUFFIX,shadc-tencentclb.net
 DOMAIN-SUFFIX,shadc-tencentclb.work
 DOMAIN-SUFFIX,shangdaoji.cn
 DOMAIN-SUFFIX,shangdaoji.com
+DOMAIN-SUFFIX,shangri-la.com
 DOMAIN-SUFFIX,sharejoytech.com
 DOMAIN-SUFFIX,sharepoint.cn
 DOMAIN-SUFFIX,sheec-tencentclb.cloud
