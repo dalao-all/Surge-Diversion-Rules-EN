@@ -1227,11 +1227,11 @@
         "url": "https://raw.githubusercontent.com/SukkaW/Surge/master/LICENSE",
         "verified_url": "https://raw.githubusercontent.com/SukkaW/Surge/8a4972eb334f3fd9d0c813577d47d04c4c442bf9/LICENSE"
       },
-      "rules": 151704,
-      "semantic_sha256": "171ec69d5eed4e1e44443ce488f6f836016086a5ef1b161a958a30fa023e2177",
-      "sha256": "795f6a5fd7111857709a276c00d8cb98b6f5669cb7966a8554d8f7d0829c35a0",
-      "upstream_commit": "9ed7a3016a4cc88a39b341110f0d95b6a185ff2c",
-      "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/9ed7a3016a4cc88a39b341110f0d95b6a185ff2c/List/domainset/reject.conf"
+      "rules": 151860,
+      "semantic_sha256": "689982d7d937806437dfac25fbd8e1eb4821f40ded0fc8184f64994575f63082",
+      "sha256": "0e05ba8db916d35b5961a57ebf854b35e73991fe85d3c26b4983d059971ee72f",
+      "upstream_commit": "b16fd971dbec77d9c6787f93536b30f1e129e343",
+      "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/b16fd971dbec77d9c6787f93536b30f1e129e343/List/domainset/reject.conf"
     },
     "skk:List/non_ip/direct.conf": {
       "license": {
@@ -1247,8 +1247,8 @@
       "rules": 182,
       "semantic_sha256": "9a0533db5f2f1c60ff46e4a50116017cae7a65a27445c8c6f5cd05e3d27c80e8",
       "sha256": "19af7ef129bb4924228c5da6be72a90c5931b1656d8ac2bc5fe5437269e9a674",
-      "upstream_commit": "9ed7a3016a4cc88a39b341110f0d95b6a185ff2c",
-      "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/9ed7a3016a4cc88a39b341110f0d95b6a185ff2c/List/non_ip/direct.conf"
+      "upstream_commit": "b16fd971dbec77d9c6787f93536b30f1e129e343",
+      "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/b16fd971dbec77d9c6787f93536b30f1e129e343/List/non_ip/direct.conf"
     },
     "skk:List/non_ip/domestic.conf": {
       "license": {
@@ -1264,8 +1264,8 @@
       "rules": 875,
       "semantic_sha256": "9852d6d979615303c891db0d74625dfd16925368262969e9f16d07a1d834171e",
       "sha256": "4dbdd0c96a5469bc8edb84f9b8adce7429d0d35ef14654b736c3e2c5e744676e",
-      "upstream_commit": "9ed7a3016a4cc88a39b341110f0d95b6a185ff2c",
-      "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/9ed7a3016a4cc88a39b341110f0d95b6a185ff2c/List/non_ip/domestic.conf"
+      "upstream_commit": "b16fd971dbec77d9c6787f93536b30f1e129e343",
+      "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/b16fd971dbec77d9c6787f93536b30f1e129e343/List/non_ip/domestic.conf"
     },
     "user-telemetry-reject": {
       "rules": 6,
