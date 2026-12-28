@@ -1,14 +1,14 @@
 {
-  "canonical_commit": "c5d209984ea7372aed32999b3e4bec94f81a929b",
+  "canonical_commit": "e3cef1ead436a12b7d7b0dded99562ea9d8360a8",
   "canonical_repository": "dalao-all/Surge-Diversion-Rules",
   "files": {
-    "dist/v4/SHA256SUMS": "49ca9d27402af14750b54a3ceb1e480b0f83be682c090d0494d146cffa9a0fe8",
+    "dist/v4/SHA256SUMS": "2fa0557f01451adf812c7e199adcb3c00f8875bf92f3c4e77afabc17d1d699ff",
     "dist/v4/ads-storm.list": "3f12dc0d1595d2154288cf02a0095f495a7e0f5ed3447a757b2376d121bacec7",
-    "dist/v4/ads.domainset": "bc4b686f6c9f881893e1f98d3d5eb0f6aa6b2a92b0051ea9022b455b0832e87c",
-    "dist/v4/ads.list": "71d0da4cb37235fd58ff8b619476a9ba66b41c4d05ef1ed0bccca72c4203d763",
+    "dist/v4/ads.domainset": "19bfc43c2ef87c75e500f60e0cf6aa97ce079253ce3971739154e022caa541c0",
+    "dist/v4/ads.list": "1b63b12292866586d69867a7e6705e87eab507f2c60abdecdcf0fd13bb6db39f",
     "dist/v4/ai.list": "78124a22c58139a5748a8ac1c18509feed636c8e3535ff2e0b88c633cd695762",
     "dist/v4/binance.list": "a8ab2ac9cad481b1a72c2e7f682d3bc9ed53cfea24319aef78a704e21f9e5c20",
-    "dist/v4/cn.list": "d2f6cd21e72006f8c0cb2f53f3f933995d9c1c7a7fed02747aa1702947c1f40e",
+    "dist/v4/cn.list": "0d19c950bba3e741a7d7128c34777cfb33b498533ebb7f2c8481f916e1e44a76",
     "dist/v4/content-audit.json": "2ff97efdff77a233d54f9ba236aebdb31ab2d732bd56095e27202a8ea0876a48",
     "dist/v4/global.list": "052956009d6fee209d4b1dead1355c230e28d2572540a271019dee4fa18e7ff4",
     "dist/v4/google.list": "be7b5e09b5bbdc29727c18584727ad0ba15c737fedaaf121d0f1901687b16dcc",
@@ -26,10 +26,10 @@
     "dist/v4/protect-uk.list": "47cf2d48ca9c3ee57f490da20bc0e9f32d15578ea9d8b98601f18932353dc7e6",
     "dist/v4/protect-wise.list": "9bd45dfb43cb62bbe6958c8c482f10c6cf52f6ae646b82b5f820ce0f96ccef36",
     "dist/v4/protected-history.json": "93a4231f66cb5e38f410628f1f83b7ce1f0dcdc053fabf15c7aa511fa4719f2b",
-    "dist/v4/provenance.ndjson.gz": "6c68c7e0dc35171871f4a68167ebf706322d86b80cb50f4401d59bf5ab37a1b5",
-    "dist/v4/report.json": "524742fb34e2a6e38555e4d7127379fcff068bbf76f083bf850abc4d02a81e81",
-    "dist/v4/source-rules.json": "e273d7437e959a3e338bec4145e31e3506607238fc287cd57f943ab62b239062",
-    "dist/v4/sources.lock.json": "d489859209b03ffafe3adebe33cc63445abb7b9371f20c074111b013f5ede00d",
+    "dist/v4/provenance.ndjson.gz": "117f61f8cf1f6dc4a7f84cce1124c9eddc863ef64b65493c48199a15b78bb457",
+    "dist/v4/report.json": "920d3f58432311393b3164cc572db73f2e618a6c55a1889c9460b981452dc1ac",
+    "dist/v4/source-rules.json": "e17b26dfcdcd42eaff19c00b1b0be25baef1a87d8edaca818397cf31efaa1aa1",
+    "dist/v4/sources.lock.json": "276e7b85e94f6ae713fbf087925da01eebe385df253c57978d5a0d921ad45be3",
     "dist/v4/stream.list": "d0fee1e2e989cee88fe4023832a4d8b16c1e118a88276a337f1a82076fe65229",
     "dist/v4/tiktok.list": "2170c8722569474eca1c6c346fd9c1f5428731c1c01cb586ee4b8775e2a0d864",
     "dist/v4/uk.list": "da139c1f694847294603e919bd890012e810b34c9491b5e850748f541b828e7a",
@@ -114,7 +114,7 @@
     "scripts/sync_from_canonical.py": "885dfb186de5a2e765ee87b5665d67d0b59324cf0fa3e01d55f17bee15aebc89",
     "scripts/test_sync.py": "e2c1c410ce6ff174992f555ca36da2d44bf3ee2b8e148c490c783aa14771e2ca"
   },
-  "validated_input_commit": "5980d9108988599788df0d6db8a4e74418198318",
-  "validation_run_id": 51703136145,
-  "validation_run_url": "https://github.com/dalao-all/Surge-Diversion-Rules/actions/runs/51703136145"
+  "validated_input_commit": "c5d209984ea7372aed32999b3e4bec94f81a929b",
+  "validation_run_id": 52202846444,
+  "validation_run_url": "https://github.com/dalao-all/Surge-Diversion-Rules/actions/runs/52202846444"
 }
